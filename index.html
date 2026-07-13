@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Little Universe ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+<div id="loading-screen">
+    <div class="loader-content">
+        <div class="heart-loader">❤️</div>
+        <h1>Loading Our Little Universe...</h1>
+        <p>Please wait loveee ❤️</p>
+        <div class="loading-bar"><div class="loading-progress"></div></div>
+    </div>
+</div>
+
+<div class="galaxy">
+    <div class="stars"></div>
+    <div class="stars2"></div>
+    <div class="stars3"></div>
+    <div class="nebula"></div>
+    <div class="moon"></div>
+    <div class="shooting-stars">
+        <span></span><span></span><span></span><span></span><span></span>
+    </div>
+</div>
+
+<div id="rose-container"></div>
+<div id="heart-container"></div>
+
+<audio id="bgMusic" loop>
+    <source src="assets/music/Silent Sanctuary - 14 (Lyrics).mp3" type="audio/mp3">
+</audio>
+
+<main id="mainWebsite">
+    <section class="hero">
+        <div class="glass">
+            <h3>Made with Love</h3>
+            <h1>Michael <span>❤️</span> Alyssa</h1>
+            <p>Happy 11th Monthsary Loveee ❤️ Every line of this website was made only for you.</p>
+            <button id="startJourney">Begin Our Journey <i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+    </section>
+
+    <section class="intro">
+        <div class="container">
+            <h2>Welcome to Our Little Universe 🌌</h2>
+            <p>Hi Loveee... Before anything else, thank you for opening this website. This isn't just a simple webpage. It's a collection of memories, love, dreams, and promises made especially for you.</p>
+            <p>Every click, every animation, every heart, and every message was created with love. I hope you'll enjoy every little surprise waiting for you. ❤️</p>
+        </div>
+    </section>
+
+    <section id="proposal">
+        <div class="proposal-card">
+            <div class="big-heart">❤️</div>
+            <h2>Loveee...</h2>
+            <p>After everything we have been through... After every laugh... Every memory... Every challenge...</p>
+            <h1>Will You Stay With Me Forever? 💍</h1>
+            <div class="proposal-buttons">
+                <button id="yesButton">YES ❤️</button>
+                <button id="noButton">NO 😅</button>
+            </div>
+            <p id="proposalResult"></p>
+        </div>
+    </section>
+
+    <section id="passwordSection">
+        <div class="password-card">
+            <h2>🔐 Secret Password</h2>
+            <p>Only my favorite person knows this password.</p>
+            <input type="password" id="password" placeholder="Enter Password">
+            <button id="unlock">Unlock My Heart ❤️</button>
+            <p id="passwordMessage"></p>
+        </div>
+    </section>
+
+    <div id="unlockableContent">
+        <section id="lockedContent">
+            <div class="locked-box">
+                <i class="fa-solid fa-lock"></i>
+                <h2>Complete the mini-games first to unlock the rest of our little universe.</h2>
+            </div>
+        </section>
+
+        <section id="games">
+        <h2>Mini Games 🎮</h2>
+        <div class="game-grid">
+            <div class="game-card game-card--heart">
+                <i class="fa-solid fa-heart"></i>
+                <h3>Game 1</h3>
+                <p>Collect 11 Hearts</p>
+                <div class="heart-collector" id="heartCollector" aria-live="polite"></div>
+                <button id="heartButton" disabled>Locked</button>
+            </div>
+            <div class="game-card game-card--puzzle">
+                <i class="fa-solid fa-puzzle-piece"></i>
+                <h3>Game 2</h3>
+                <p>Picture Puzzle</p>
+                <div class="puzzle-board" id="puzzleBoard"></div>
+                <button id="puzzleButton" disabled>Locked</button>
+            </div>
+            <div class="game-card">
+                <i class="fa-solid fa-gift"></i>
+                <h3>Game 3</h3>
+                <p>Mystery Gift</p>
+                <button disabled>Locked</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="hidden-after-games">
+        <div class="container">
+            <h2>Our Memories 📸❤️</h2>
+            <p>Every picture has a story. Every moment with you is a memory I want to keep forever.</p>
+            <div class="gallery-grid">
+                <div class="photo-card" data-message="Ang unang ngiting iyon ang dahilan kung bakit mahal kita nang sobra. Parang sa sandaling iyon, alam ko na may espesyal na kwento na tayo. 💙"><img src="assets/images/pic1.jfif" alt="Memory 1"><p>Our first little smile together 💙</p></div>
+                <div class="photo-card" data-message="Ang mga tingin mo noon pa man ay nag-iwan ng init sa puso ko. Sa bawat pagtingin mo, parang may mahal na tao akong nakikita. 🤍"><img src="assets/images/pic2.jfif" alt="Memory 2"><p>That soft look that still melts my heart 🤍</p></div>
+                <div class="photo-card" data-message="Simpleng sandali lang pero para sa akin, parang isang mahalagang parte ng ating kwento na hindi ko kailanman malilimutan. 🌷"><img src="assets/images/pic3.jfif" alt="Memory 3"><p>A simple moment, but it felt like forever 🌷</p></div>
+                <div class="photo-card" data-message="Ang presensya mo lang ang nagiging mas maganda ang kahit anong araw. Ikaw ang dahilan kung bakit kahit simple, ay espesyal. 🌤️"><img src="assets/images/pic4.jfif" alt="Memory 4"><p>Your sweet little presence makes everything brighter 🌤️</p></div>
+                <div class="photo-card" data-message="Bawat tingin mo para sa akin ay parang love letter na hindi ko kailanman pinapagod basahin. ✨"><img src="assets/images/pic5.jfif" alt="Memory 5"><p>Every look from you feels like a love letter ✨</p></div>
+                <div class="photo-card" data-message="Parang sa araw na iyon, nakita ko ulit kung gaano ka ka-beautiful at ka-special sa buhay ko. 🫶"><img src="assets/images/pic6.jfif" alt="Memory 6"><p>Still thinking about how beautiful you looked that day 🫶</p></div>
+                <div class="photo-card" data-message="Ikaw ang paborito kong tao, at ang bawat sandali kasama ka ay parang pahinga sa puso ko. ❤️"><img src="assets/images/pic7.jfif" alt="Memory 7"><p>My favorite person, my favorite view ❤️</p></div>
+                <div class="photo-card" data-message="Isa sa mga sandaling gusto kong ilagay sa puso ko at hindi ko kailanman kalimutan. 🤍"><img src="assets/images/pic8.jfif" alt="Memory 8"><p>One of those moments I want to keep forever 🤍</p></div>
+                <div class="photo-card" data-message="Sa bawat bagong adventure natin, mas lalo akong natututo na mahalin ka pa nang mas malalim. 🌎"><img src="assets/images/pic9.jfif" alt="Memory 9"><p>More adventures, more laughter, more us 🌎</p></div>
+                <div class="photo-card" data-message="Ang kwento natin ay patuloy na nagiging mas sweet bawat araw, at gusto ko itong dalhin hanggang sa dulo ng buhay ko. 💖"><img src="assets/images/pic10.jfif" alt="Memory 10"><p>Our story keeps getting sweeter every day 💖</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="loveMessages" class="hidden-after-games">
+        <div class="container">
+            <h2>Messages From My Heart 💌</h2>
+            <div class="message-box">
+                <h3>Hi, Loveee ❤️</h3>
+                <p>Kung nababasa mo na ito, ibig sabihin na-unlock mo na ang maliit na universe na ginawa ko para sa'yo. Hindi ito simpleng website lamang. Bawat design, bawat animation, at bawat mensaheng makikita mo rito ay ginawa ko dahil espesyal ka sa akin.</p>
+                <p>Salamat dahil dumating ka sa buhay ko. Salamat dahil naging parte ka ng araw-araw ko. Salamat dahil pinili mong manatili kahit hindi naging perpekto ang lahat.</p>
+                <p>Sa loob ng labing-isang buwan, ang dami na nating nabuong alaala. May mga tawanan. May mga kwentuhan. May mga tampuhan. May mga araw na mahirap. Pero sa kabila ng lahat, nandito pa rin tayo.</p>
+                <p>Doon ko nakita na ang tunay na pagmamahal ay hindi lang tungkol sa masasayang araw. Ito ay tungkol sa pagpili sa isa't isa kahit may mga pagsubok.</p>
+                <p>Loveee, gusto kong malaman mo na proud ako sa'yo. Proud ako sa mga ginagawa mo. Proud ako sa mga pangarap mo. At lagi akong nandito para suportahan ka.</p>
+                <p>Hindi ko man alam ang lahat ng mangyayari sa future natin, pero alam kong gusto kong ikaw pa rin ang kasama ko sa paggawa ng mga bagong alaala.</p>
+                <p>Ikaw ang paborito kong tao. Ikaw ang pahinga ko. Ikaw ang tahanan ko. At ikaw ang isa sa pinakamagandang biyaya na dumating sa buhay ko. ❤️</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="timeline" class="hidden-after-games">
+        <div class="container">
+            <h2>Our Story 📖❤️</h2>
+            <div class="timeline">
+                <div class="timeline-item"><div class="timeline-dot">❤️</div><div class="timeline-content"><h3>First Chapter</h3><p>The day our story started.</p></div></div>
+                <div class="timeline-item"><div class="timeline-dot">💬</div><div class="timeline-content"><h3>First Conversations</h3><p>The moments when we started knowing each other.</p></div></div>
+                <div class="timeline-item"><div class="timeline-dot">🥰</div><div class="timeline-content"><h3>The Moment We Became Us</h3><p>The beginning of our relationship.</p></div></div>
+                <div class="timeline-item"><div class="timeline-dot">❤️</div><div class="timeline-content"><h3>11 Months Together</h3><p>Still choosing each other every day.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="counter" class="hidden-after-games">
+        <div class="container">
+            <h2>Our Time Together ❤️</h2>
+            <p>Every second with you is a memory worth keeping.</p>
+            <div class="counter-box">
+                <div class="time-card"><h3 id="months">0</h3><span>Months</span></div>
+                <div class="time-card"><h3 id="days">0</h3><span>Days</span></div>
+                <div class="time-card"><h3 id="hours">0</h3><span>Hours</span></div>
+                <div class="time-card"><h3 id="minutes">0</h3><span>Minutes</span></div>
+                <div class="time-card"><h3 id="seconds">0</h3><span>Seconds</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="proposal">
+        <div class="proposal-card">
+            <div class="big-heart">❤️</div>
+            <h2>Loveee...</h2>
+            <p>After everything we have been through... After every laugh... Every memory... Every challenge...</p>
+            <h1>Will You Stay With Me Forever? 💍</h1>
+            <div class="proposal-buttons">
+                <button id="yesButton">YES ❤️</button>
+                <button id="noButton">NO 😅</button>
+            </div>
+            <p id="proposalResult"></p>
+        </div>
+    </section>
+
+    <section id="ending" class="hidden-after-games">
+        <div class="ending-container">
+            <h1>Happy 11th Monthsary Alyssa ❤️</h1>
+            <div class="final-heart">❤️</div>
+            <p>Thank you for being my favorite person. Thank you for being my safe place. Thank you for being my happiness.</p>
+            <p>I hope we create more memories, more adventures, more dreams, and more years together.</p>
+            <h2>I Love You So Much, Loveee 🤍</h2>
+            <div class="firework-container"></div>
+        </div>
+    </section>
+
+    <div id="musicControl">
+        <button id="musicButton">🎵</button>
+    </div>
+
+        <div class="secret-heart heart-one">❤️</div>
+        <div class="secret-heart heart-two">❤️</div>
+        <div class="secret-heart heart-three">❤️</div>
+        <div class="secret-heart heart-four">❤️</div>
+        <div class="secret-heart heart-five">❤️</div>
+    </div>
+</main>
+
+<footer>
+    <h3>Our Little Universe 🌌❤️</h3>
+    <p>Made with love by Michael for Alyssa</p>
+    <p>August 14, 2026</p>
+    <p>Forever and always. ❤️</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
